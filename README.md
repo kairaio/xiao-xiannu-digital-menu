@@ -1,36 +1,35 @@
-# 小仙女 Japanese Restaurant — Digital Menu + Delivery Pro
+# Xiao Xiannu Japanese Cuisine — Digital Menu & Delivery Demo
 
-Premium, mobile-first digital ordering demonstration for **小仙女日式料理 / Xiao Xiannu Japanese Cuisine** in Cambodia.
+Restaurant digital-ordering demonstration for **小仙女日式料理 / Xiao Xiannu Japanese Cuisine**, recorded in the project as a Cambodia-based restaurant.
 
-## Features
+## Purpose
+Provide a mobile-first restaurant menu, cart, checkout, messaging handoff, and delivery-operations demonstration.
 
-- Original restaurant food photography
-- Multi-item cart, quantity controls, removal, and item notes
-- Delivery, Pickup, and Dine-In checkout
-- Automatic subtotal, delivery fee, and grand total
-- Complete WhatsApp/Telegram order-message handoff
-- Customer order tracking
-- Driver Mode with multiple delivery stops
-- Admin order dashboard and delivery status controls
-- Responsive smartphone, tablet, and desktop layouts
+## Features documented in the project
+- Restaurant menu and food photography.
+- Multi-item cart, quantity controls, removal, and item notes.
+- Delivery, Pickup, and Dine-In checkout.
+- Subtotal, delivery-fee, and grand-total calculation.
+- WhatsApp / Telegram order-message handoff.
+- Customer order-tracking interface.
+- Driver Mode with multiple delivery stops.
+- Admin order dashboard and delivery-status controls.
 
-## Demo accuracy
+## Demo accuracy and limitations
+Menu browsing, cart, calculations, checkout form, and message generation are described as functional frontend behavior. Driver movement, live GPS, real-time backend synchronization, and multi-device tracking are simulations unless separately connected to a production backend.
 
-The menu, cart, calculations, checkout form, and order-message generation are functional. Driver movement, live GPS, real-time backend synchronization, and multi-device tracking are explicitly presented as simulations. Production GPS tracking requires a backend and the driver's phone Geolocation API.
-
-The `$39.90` set is intentionally excluded until its official name and contents are confirmed. Admin WhatsApp and Telegram contacts are intentionally not hard-coded until the restaurant provides them.
+The previous project README records that one set menu was intentionally excluded pending confirmation of its official name and contents. Admin WhatsApp and Telegram contacts were intentionally not hard-coded pending restaurant confirmation. Recheck current source before assuming these details remain unchanged.
 
 ## Development
-
 Requires Node.js 22 or newer.
-
 ```bash
 npm install
 npm run dev
-```
-
-Production build:
-
-```bash
 npm run build
 ```
+
+## Production requirements
+Before launch, confirm menu and prices, contact details, restaurant opening hours, delivery zones, privacy notice, backend persistence, authentication, real GPS permissions, and order-status integrity. A generated message or simulated driver location is not a confirmed order or live tracking.
+
+## Current status
+**Frontend demo / prototype.** Production order processing, payment, and live driver tracking must be verified separately.
